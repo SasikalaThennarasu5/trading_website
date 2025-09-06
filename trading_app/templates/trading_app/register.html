@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Register{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+  <div class="row justify-content-center align-items-center">
+
+    <!-- Left Image -->
+    <div class="col-md-5 text-center mb-4 mb-md-0">
+      <img src="{% static 'trading_app/images/login-gold.png' %}" 
+           alt="Register Gold Image" class="img-fluid ">
+    </div>
+
+    <!-- Right Register Form -->
+    <div class="col-md-5">
+      <div class="card p-4" style="background-color:#070c0e; border:none;">
+        <h3 class="text-center mb-4" style="color:#bafd02;">Register</h3>
+        
+        <form>
+          <!-- Name -->
+          <div class="mb-3">
+            <label class="form-label" style="color:#bafd02;">Name</label>
+            <input type="text" class="form-control rounded-pill" placeholder="Enter your name">
+          </div>
+
+          <!-- Mobile -->
+          <div class="mb-3">
+            <label class="form-label" style="color:#bafd02;">Mobile No</label>
+            <input type="text" class="form-control rounded-pill" placeholder="Enter mobile number">
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label class="form-label" style="color:#bafd02;">E-mail Id</label>
+            <input type="email" class="form-control rounded-pill" placeholder="Enter email">
+          </div>
+
+          <!-- Password -->
+          <div class="mb-3">
+            <label class="form-label" style="color:#bafd02;">Password</label>
+            <input type="password" class="form-control rounded-pill" placeholder="Enter password">
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="mb-3">
+            <label class="form-label" style="color:#bafd02;">Confirm Password</label>
+            <input type="password" class="form-control rounded-pill" placeholder="Confirm password">
+          </div>
+
+          <!-- Register Button -->
+          <div class="d-grid mb-3">
+            <button type="submit" class="btn rounded-pill" style="background:#333; color:white;">Register</button>
+          </div>
+
+          <!-- Already have account -->
+          <p class="text-center" style="color:#bafd02;">
+            Already Have an Account? 
+            <a href="{% url 'login' %}" class="text-decoration-none" style="color:#bafd02;">Log in Here</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

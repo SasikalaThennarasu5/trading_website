@@ -1,0 +1,155 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Partner{% endblock %}
+
+{% block content %}
+<style>
+  body {
+    background-color: #070c0e;
+  }
+  .partner-form input,
+  .partner-form select {
+    background: #fff;
+    border: none;
+    padding: 10px 20px;
+  }
+  .partner-form input::placeholder {
+    color: #777;
+  }
+  .partner-form .btn-otp {
+    background: #bafd02;
+    color: #070c0e;
+    font-weight: 600;
+    padding: 10px;
+  }
+  .feature-box {
+    background: #0d1417;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+  }
+  .feature-box h6 {
+    color: #bafd02;
+    margin-top: 10px;
+  }
+  .feature-box p {
+    font-size: 14px;
+    color: #ccc;
+  }
+</style>
+
+<div class="container py-5">
+  <div class="row align-items-center g-4">
+    <!-- Left Image -->
+    <div class="col-md-5 text-center">
+      <img src="{% static 'trading_app/images/partner-img.png' %}" 
+           alt="Partner Image" class="img-fluid">
+    </div>
+
+    <!-- Right Form -->
+    <div class="col-md-7">
+      <h4 class="text-white mb-4">
+        Welcome to the First Step of Becoming a 
+        <span style="color:#bafd02;">TRACO</span> Partner
+      </h4>
+
+      <form class="row g-3 partner-form">
+        <div class="col-md-6">
+          <input type="text" class="form-control rounded-pill" placeholder="Your Name">
+        </div>
+        <div class="col-md-6">
+          <input type="text" class="form-control rounded-pill" placeholder="Phone Number">
+        </div>
+        <div class="col-md-12">
+          <input type="email" class="form-control rounded-pill" placeholder="E-Mail Id">
+        </div>
+        <div class="col-md-6">
+          <select class="form-select rounded-pill">
+            <option selected disabled>Select a City</option>
+            <option>Chennai</option>
+            <option>Mumbai</option>
+            <option>Delhi</option>
+          </select>
+        </div>
+        <div class="col-md-6">
+          <input type="text" class="form-control rounded-pill" placeholder="Pin Code">
+        </div>
+        <div class="col-md-12 d-grid">
+          <button type="submit" class="btn rounded-pill btn-otp">Send OTP</button>
+        </div>
+      </form>
+
+      <p class="mt-3 text-white small">
+        Contact us Alternatively, You can Contact Our Business Partner Team <br>
+        <strong>Phone Number :</strong> 022 982231 <br>
+        <strong>Email id :</strong> Businesspartner@tranco.in
+      </p>
+    </div>
+  </div>
+
+  <!-- Highlight Section -->
+  <div class="text-center my-5">
+    <h6 style="color:#bafd02;" class="fw-bold">
+      People become partners to earn passive income and grow with a trusted brand.
+    </h6>
+    <p class="text-white">
+      They get access to high commissions, marketing support, and long-term business potential.
+    </p>
+  </div>
+<!-- Features Section -->
+<div class="container my-5">
+  <div class="row g-5 align-items-start text-white">
+    
+    <!-- Technology -->
+    <div class="col-md-6 d-flex">
+      <img src="{% static 'trading_app/images/tech.png' %}" alt="Technology" class="me-3 feature-icon">
+      <div>
+        <h5 class="fw-bold text-accent">Technology</h5>
+        <p>
+          A customer-centric focus on technology with pioneering product launches like TradeTiger, 
+          online browser-based trading, installable terminals, mobile, call n trade and in-person 
+          trade through branch offices.
+        </p>
+      </div>
+    </div>
+
+    <!-- Training -->
+    <div class="col-md-6 d-flex">
+      <img src="{% static 'trading_app/images/training.png' %}" alt="Training" class="me-3 feature-icon">
+      <div>
+        <h5 class="fw-bold text-accent">Training</h5>
+        <p>
+          Comprehensive training for the business partner and their employees at the nearest branch.
+        </p>
+      </div>
+    </div>
+
+    <!-- Research -->
+    <div class="col-md-6 d-flex">
+      <img src="{% static 'trading_app/images/research.png' %}" alt="Research" class="me-3 feature-icon">
+      <div>
+        <h5 class="fw-bold text-accent">Research</h5>
+        <p>
+          In an information-centric business like ours, knowledge makes all the difference. 
+          We deliver quality and in-depth research.
+        </p>
+      </div>
+    </div>
+
+    <!-- Marketing Support -->
+    <div class="col-md-6 d-flex">
+      <img src="{% static 'trading_app/images/marketing.png' %}" alt="Marketing Support" class="me-3 feature-icon">
+      <div>
+        <h5 class="fw-bold text-accent">Marketing Support</h5>
+        <p>
+          Facilitating business development by client level events, and activities for your outlet.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</div>
+{% endblock %}
